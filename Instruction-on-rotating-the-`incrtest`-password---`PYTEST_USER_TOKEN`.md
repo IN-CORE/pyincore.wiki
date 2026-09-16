@@ -9,12 +9,11 @@ signing key
 ```
 
 ---
-## Update the `incrtest` user's password
-`incrtest` exists in **both** dev and prod realms. CI authenticates against **dev** (`dev.in-core.org`), not prod. Change the password in the realm you actually need.
-
 ### 1. Change the password (Keycloak)
 
 The admin console UI of dev is currently broken (mixed-content: it requests `http://` from an HTTPS page). Use `kcadm.sh` inside the pod instead.
+Update the `incrtest` user's password
+`incrtest` exists in **both** dev and prod realms. CI authenticates against **dev** (`dev.in-core.org`), not prod. Change the password in the realm you actually need.
 
 ### 2. Encode the new `PYTEST_USER_TOKEN`
 Only needs openssl. Prompts for password + signing key; neither is echoed or kept in history.
