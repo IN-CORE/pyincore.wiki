@@ -13,11 +13,13 @@ Each repository section has the same five parts:
 - [Getting the source](#getting-the-source)
 - [Shared prerequisites](#shared-prerequisites)
 - [IN-CORE account and tokens](#in-core-account-and-tokens)
-- Python libraries: [pyincore](#pyincore) · [pyincore-viz](#pyincore-viz) · [pyincore-data](#pyincore-data) · [pyincore-incubator](#pyincore-incubator)
-- Python based services: [incore-auth](#incore-auth) · [plotting-service](#plotting-service) · [maestro-service](#maestro-service)
-- Java based services: [incore-services](#incore-services)
-- JavaScript/TypeScript based user interface: [incore-ui](#incore-ui) · [incore-studio](#incore-studio)
-- Docs and infrastructure: [incore-docs](#incore-docs) · [incore-helm](#incore-helm) · [incore-lab](#incore-lab)
+- Python libraries: [pyincore](https://github.com/IN-CORE/pyincore) · [pyincore-viz](https://github.com/IN-CORE/pyincore-viz) · [pyincore-data](https://github.com/IN-CORE/pyincore-data) · [pyincore-incubator](https://github.com/IN-CORE/pyincore-incubator)
+- Python based services: [incore-auth](https://github.com/IN-CORE/incore-auth) · [plotting-service](https://github.com/IN-CORE/plotting-service) · [maestro-service](https://github.com/IN-CORE/maestro-service)
+- Java based services: [incore-services](https://github.com/IN-CORE/incore-services)
+- JavaScript/TypeScript based user interface: [incore-ui](https://github.com/IN-CORE/incore-ui) · [incore-studio](https://github.com/IN-CORE/incore-studio)
+- Docs and infrastructure: [incore-docs](https://github.com/IN-CORE/incore-docs) · [incore-helm](https://github.com/IN-CORE/incore-helm) · [incore-lab](https://github.com/IN-CORE/incore-lab)
+
+---
 
 ---
 
